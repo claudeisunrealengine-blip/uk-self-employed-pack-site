@@ -1,0 +1,25 @@
+section,field,value,notes
+seller,business_name,[Your trading name],Sole trader name as you trade it
+seller,address,[Street / Town / Postcode],UK address
+seller,email,[Email],
+seller,phone,[Phone],Optional
+seller,utr,[Unique Taxpayer Reference],Optional; add only if you want it on invoices
+invoice,invoice_number,[INV-0001],Use a sequence with no gaps
+invoice,invoice_date,[DD/MM/YYYY],UK date format
+invoice,payment_due,[DD/MM/YYYY],Agree terms with your client
+invoice,customer_name,[Client name],
+invoice,customer_address,[Client address],
+line,item_1_description,[Service or product],
+line,item_1_quantity,1,
+line,item_1_unit_price_gbp,0.00,
+line,item_1_line_total_gbp,0.00,quantity x unit price
+totals,subtotal_gbp,0.00,
+totals,vat_gbp,0.00,Leave blank or 0.00 if not VAT registered; check your own VAT position
+totals,total_due_gbp,0.00,
+payment,bank_name,[Bank],
+payment,account_name,[Account name],
+payment,sort_code,[00-00-00],
+payment,account_number,[00000000],
+payment,payment_reference,[INV-0001],
+footer,note,Thank you for your business.,Edit as needed
+footer,legal,Not tax advice. Check your own invoicing and VAT obligations with an accountant or GOV.UK.,
